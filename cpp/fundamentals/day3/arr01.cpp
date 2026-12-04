@@ -15,16 +15,18 @@ string classifyNumber(int n) {
 }
 
 bool isPositive(int n) {
-    if (n > 0) {
-        return true;
-    } else {
-        return false;
-    }
+    // if (n > 0) {
+    //     return true;
+    // } else {
+    //     return false;
+    // }
+    return n >= 0;
 }
 
 int main() {
     
-    cout << boolalpha << isPositive(-9) << endl;    
+    cout << boolalpha << isPositive(0) << endl;    
+    cout << classifyNumber(-2) << endl;    
     
     
     return 0;
