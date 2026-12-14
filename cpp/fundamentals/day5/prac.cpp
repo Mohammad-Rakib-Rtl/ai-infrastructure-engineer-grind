@@ -7,9 +7,5 @@ int main() {
 
     cout << "My age is: " << *ptr + 1 << endl;
 
-    
-
-
-
     return 0;
 }
