@@ -26,9 +26,9 @@ int main() {
     vector<int> myArr = {1, 3, 2, 1};
 
     // cout << myArr.size() << endl;
-    vector<int> ans = getConcatenation(myArr);
+    vector<int> myAns = getConcatenation(myArr);
 
-    for (int n: ans) {
+    for (int n: myAns) {
         cout << n << " ";
     }
 
@@ -42,36 +42,36 @@ int main() {
 // 35 minutes I took got green Accepted on LeetCode!
 // I have a question why it didnt change when i run my main() using below logic
 
-int main() {
+// int main() {
     
-    // vector<int> myArr = {1, 2, 1};
-    vector<int> myArr = {1, 3, 2, 1};
+//     // vector<int> myArr = {1, 2, 1};
+//     vector<int> myArr = {1, 3, 2, 1};
 
-    getConcatenation(myArr);
+//     getConcatenation(myArr);
 
-    for (int n: myArr) {
-        cout << n << " ";
-    }
+//     for (int n: myArr) {
+//         cout << n << " ";
+//     }
 
     
-    return 0;
-}
+//     return 0;
+// }
 
-// answer submitted in leetcode
+// // answer submitted in leetcode
 
-class Solution {
-public:
-    vector<int> getConcatenation(vector<int>& nums) {
+// class Solution {
+// public:
+//     vector<int> getConcatenation(vector<int>& nums) {
 
-        vector<int> ans = nums;
+//         vector<int> ans = nums;
 
-        for (int i = 0; i < nums.size(); i++) {
+//         for (int i = 0; i < nums.size(); i++) {
 
-            ans.push_back(nums[i]);
+//             ans.push_back(nums[i]);
 
-        }
+//         }
 
-        return ans;
+//         return ans;
         
-    }
-};
+//     }
+// };

@@ -34,22 +34,22 @@ int main() {
 //space complexity here is O(1) because it just changing the existing vector array not creating or using new array
 // 25 minutes I took got green Accepted on LeetCode!
 // But i didnt understand the pattern in leetcode first when i see i scared by watching this: 
-class Solution {
-public:
-    vector<int> runningSum(vector<int>& nums) {
+// class Solution {
+// public:
+//     vector<int> runningSum(vector<int>& nums) {
         
-    }
-};
+//     }
+// };
 
 
-// then i just paste below code inside of it and it run successfully
+// // then i just paste below code inside of it and it run successfully
 
-class Solution {
-public:
-    vector<int> runningSum(vector<int>& nums) {
-        for (int i = 1; i < nums.size(); i++) {
-            nums[i] = nums[i-1] + nums[i];
-        }
-        return nums;
-    }
-};
+// class Solution {
+// public:
+//     vector<int> runningSum(vector<int>& nums) {
+//         for (int i = 1; i < nums.size(); i++) {
+//             nums[i] = nums[i-1] + nums[i];
+//         }
+//         return nums;
+//     }
+// };
