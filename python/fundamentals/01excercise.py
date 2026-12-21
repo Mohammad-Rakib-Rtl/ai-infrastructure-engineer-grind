@@ -27,11 +27,11 @@ university = "HITSZ"
 height = 5.5
 learning_programming = True
 
-print("Name:",name)
-print("Age:",age)
-print("University:",university)
-print("Height:",height)
-print("Learning Programming:",learning_programming)
+print("Name:", name)
+print("Age:", age)
+print("University:", university)
+print("Height:", height)
+print("Learning Programming:", learning_programming)
 
 
 
