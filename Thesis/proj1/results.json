@@ -1,0 +1,17 @@
+[
+  {
+    "id": "qasper_1",
+    "base_out": 50,
+    "comp_out": 55
+  },
+  {
+    "id": "qasper_2",
+    "base_out": 100,
+    "comp_out": 160
+  },
+  {
+    "id": "mnews_1",
+    "base_out": 80,
+    "comp_out": 120
+  }
+]
